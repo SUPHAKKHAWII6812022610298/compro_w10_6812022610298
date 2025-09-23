@@ -1,14 +1,14 @@
 #include <stdio.h> 
  
 int main() { 
-    float scores[2][3]; // 2 นักเรียน, 3 วิชา 
+    float scores[3][3]; // 3 นักเรียน, 3 วิชา 
     float sum_subjects[3] = {0}; // รวมคะแนนแต่ละวิชา 
     const char *subjects[] = {"Math", "Physics", "Chemistry"}; 
  
     // รับคะแนนจากผู้ใช้ 
-    for (int i = 0; i < 2; i++) { 
+    for (int i = 0; i < 3; i++) { 
         printf("Enter scores for Student %d:\n", i + 1); 
-        for (int j = 0; j < 2; j++) { 
+        for (int j = 0; j < 3; j++) { 
             printf("%s: ", subjects[j]); 
             scanf("%f", &scores[i][j]); 
             sum_subjects[j] += scores[i][j]; 

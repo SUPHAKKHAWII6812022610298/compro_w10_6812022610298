@@ -2,7 +2,8 @@
 #include <string.h> 
  
 int main() { 
-    char name1[100], name2[100]; 
+    char name1[50];
+    char name2[50]; 
  
     // รับชื่อของลูกค้า 2 คน 
     printf("Enter name of customer 1: "); 
